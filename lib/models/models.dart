@@ -753,23 +753,23 @@ class BudgetAppData {
 
     return BudgetAppData(
       wallets: rawWallets
-          .whereType>()
+          .whereType<Map<String,dynamic>>()
           .map(Wallet.fromJson)
           .toList(),
       pockets: rawPockets
-          .whereType>()
+          .whereType<Map<String,dynamic>>()
           .map(Pocket.fromJson)
           .toList(),
       transactions: rawTransactions
-          .whereType>()
+          .whereType<Map<String,dynamic>>()
           .map(Transaction.fromJson)
           .toList(),
       savingsGoals: rawSavings
-          .whereType>()
+          .whereType<Map<String,dynamic>>()
           .map(SavingsGoal.fromJson)
           .toList(),
       debts: rawDebts
-          .whereType>()
+          .whereType<Map<String,dynamic>>()
           .map(Debt.fromJson)
           .toList(),
       familyMembers: members,
